@@ -724,6 +724,7 @@ def test_rgw_credentials_absent_from_public_config(split_handler):
     opts = pub_cfg['shares']['mybucket']['options']
     assert opts['ceph_rgw:access_key'] == ''
     assert opts['ceph_rgw:secret_access_key'] == ''
+    assert opts['smb3 unix extensions'] == 'no'
 
 
 def test_rgw_credential_stub_written_to_priv_store(split_handler):

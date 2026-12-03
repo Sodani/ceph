@@ -1089,6 +1089,7 @@ def _generate_rgw_share(
             'browseable': ynbool(share.browseable),
             'kernel share modes': 'no',
             'smbd profiling share': 'yes',
+            'smb3 unix extensions': 'no',
         }
     }
 
